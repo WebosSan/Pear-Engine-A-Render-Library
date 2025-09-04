@@ -1,0 +1,7 @@
+--class-path src
+--library hxsdl
+--library hxstb_image
+--library hxglad
+--library format
+--library hxopenal
+--cpp bin/cpp
